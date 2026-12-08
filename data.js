@@ -6,24 +6,18 @@ const CATEGORIES = [
   { id: 'create', name: 'Create and automation', intro: 'Machines that run on spinning shafts and gears: crushing, pressing, farming and trains.', mods: [
     ['Create', 'create-1.21', 'The base mod. Water wheels and windmills turn shafts, belts and machines that process items for you. It also has trains and moving contraptions.', 'Make andesite alloy, a water wheel and Engineer’s Goggles. Hover any Create item in your inventory and hold W to watch how it works.', 'cf:create'],
     ['Create Crafts & Additions', 'createaddition', 'Electricity for Create: turn rotation into power and power back into rotation.', '', 'https://github.com/mrh0/createaddition'],
-    ['Create Diesel Generators', 'createdieselgenerators', 'Oil and fuels that drive engines for large builds.'],
-    ['Create Big Cannons', 'createbigcannons', 'Build working cannons block by block and fire different kinds of shells.'],
     ['Create Ore Excavation', 'createoreexcavation', 'Drills that pull resources out of underground veins.', '', 'cf:create-ore-excavation'],
     ['Create: Enchantment Industry', 'create-enchantment-industry', 'Automates enchanting and stores experience as a liquid.', '', 'https://github.com/DragonsPlusMinecraft/CreateEnchantmentIndustry'],
     ['Create: Central Kitchen', 'create-central-kitchen', 'Lets Create machines cook food from mods such as Farmer’s Delight.', '', 'https://github.com/DragonsPlusMinecraft/CreateCentralKitchen'],
     ['Create Slice & Dice', 'sliceanddice', 'More ways to automate cutting and kitchen work.'],
-    ['Create: Integrated Farming', 'create-integrated-farming', 'More farming automation.', '', 'https://github.com/DragonsPlusMinecraft/CreateIntegratedFarming'],
     ['Create: Copycats+', 'copycats', 'Blocks that take the look of other blocks, for hiding machines and detailed shapes.', '', 'https://github.com/copycats-plus/copycats'],
     ['Create Deco', 'createdeco', 'Industrial decoration blocks.'],
     ['Create: Connected', 'create_connected', 'Extra parts that make machines more compact.', '', 'https://github.com/hlysine/create_connected'],
-  ], also: ['Create Encased', 'Create: Interiors', 'Create: Bells & Whistles', 'Create Confectionery', 'Create: Copper and Zinc', 'Create: More Automation', 'Create: Ultimate Factory', 'Create: Synthetic Pressure', 'Create Cobblestone', 'Create Contraption Terminals', 'Create: Stones', 'Create: Renewable Netherite'] },
+  ], also: ['Create Encased', 'Create: Interiors', 'Create: Bells & Whistles', 'Create: Copper and Zinc', 'Create: Ultimate Factory', 'Create Cobblestone', 'Create Contraption Terminals', 'Create: Stones', 'Create: Renewable Netherite'] },
 
-  { id: 'magic', name: 'Magic', intro: 'Two magic systems, joined together in this pack.', mods: [
+  { id: 'magic', name: 'Magic', intro: 'Design your own spells and keep magical helpers.', mods: [
     ['Ars Nouveau', 'ars_nouveau', 'Design your own spells from glyphs, enchant gear and keep magical helpers and familiars.', 'Craft the Worn Notebook. It is the mod’s guide book. Then make a Novice Spell Book.', 'cf:ars-nouveau'],
-    ['Iron’s Spells ’n Spellbooks', 'irons_spellbooks', 'Ready-made spells in different schools, cast with mana from scrolls and spell books.', 'Look for scrolls in loot chests. Set a spell wheel key first, because none is set (see Controls).', 'cf:irons-spells-n-spellbooks'],
-    ['Ars ’n’ Spells', 'ars_n_spells', 'Joins the two magic mods so they can share one mana system.', '', 'https://github.com/otectus/ars-n-spells'],
-    ['Create: Wizardry', 'create_wizardry', 'Connects Create with Iron’s Spells.'],
-  ], also: ['Ars Additions', 'Ars Creo', 'Ars Polymorphia', 'Cataclysm: Spellbooks', 'Deeper and Darker: Spellbooks', 'Galosphere Spellbooks', 'Wind’s Spellbooks', 'Farmer’s Spell ’n Spellbooks'] },
+  ], also: ['Ars Additions', 'Ars Creo', 'Ars Polymorphia'] },
 
   { id: 'combat', name: 'Combat and gear', intro: 'Action-style fighting, many weapons and gear to hunt for.', mods: [
     ['Epic Fight', 'epic-fight', 'Replaces fighting with combos, dodging, guarding and weapon skills.', 'Press R to switch between mining mode and combat mode. Dodge with Left Alt and guard with right click.', 'https://epicfight-docs.readthedocs.io'],
@@ -38,7 +32,6 @@ const CATEGORIES = [
   ], also: ['P1nero’s Epic Fight Bow', 'Elytra Slot'] },
 
   { id: 'bosses', name: 'Bosses', intro: 'Big fights with rare rewards. Bring friends and good gear.', mods: [
-    ['L_Ender’s Cataclysm', 'L_Ender', 'Very hard bosses such as Ignis, the Netherite Monstrosity and the Leviathan, each in its own structure.'],
     ['Mowzie’s Mobs', 'mowziesmobs', 'Bosses and creatures with unique attacks, such as the Frostmaw and the Ferrous Wroughtnaut.'],
     ['Bosses of Mass Destruction', 'BOMD', 'Four bosses: Night Lich, Nether Gauntlet, Void Blossom and Obsidilith.', '', 'cf:bosses-of-mass-destruction-forge'],
   ], also: ['Twilight Endgame'] },
@@ -47,13 +40,11 @@ const CATEGORIES = [
     ['The Aether', 'aether-1.21', 'A sky dimension with floating islands, its own creatures and dungeons.', 'Build a portal frame from glowstone and light it with a water bucket.', 'mr:aether'],
     ['Deep Aether', 'deep_aether', 'Adds more to explore in the Aether.', '', 'mr:deep-aether'],
     ['The Twilight Forest', 'twilightforest', 'A huge forest dimension with bosses you beat in order.', 'Dig a 2 by 2 pool, surround it with flowers and throw a diamond in.', 'cf:the-twilight-forest'],
-    ['Deeper and Darker', 'deeperdarker', 'More Deep Dark content: new blocks, gear and hidden secrets.'],
     ['Jaden’s Nether Expansion', 'Jadens', 'Reworks and expands the Nether.'],
     ['Incendium', 'Incendium', 'Nether biomes and structures.', '', 'https://www.stardustlabs.net/'],
     ['Nullscape', 'Nullscape', 'A more dramatic End.', '', 'https://www.stardustlabs.net/'],
     ['Terralith', 'Terralith', 'Many new Overworld biomes.', '', 'https://www.stardustlabs.net/'],
     ['Tectonic', 'tectonic', 'Taller mountains and larger landforms.'],
-    ['Galosphere', 'Galosphere-', 'New underground biomes and features.'],
   ], also: ['Mystic’s Biomes', 'Nature’s Spirit', 'Ecologics', 'Serene Shrubbery', 'Aether Villages', 'Twilight Forest: Dungeons and Villages'] },
 
   { id: 'structures', name: 'Structures and loot', intro: 'Dungeons, villages and castles to raid.', mods: [
@@ -76,7 +67,7 @@ const CATEGORIES = [
     ['Kaleidoscope Tavern', 'kaleidoscopetavern', 'Drinks and tavern furnishings.'],
     ['Aquaculture 2', 'Aquaculture-', 'More fish, fishing rods and tackle.', '', 'https://minecraft.curseforge.com/projects/aquaculture'],
     ['Tide', 'tide-neoforge', 'A bigger fishing system with more than 100 new fish.'],
-  ], also: ['[Let’s Do] Herbal Brews', '[Let’s Do] Beachparty', '[Let’s Do] Blooming Nature', 'Aether’s Delight', 'Ars Nouveau’s Flavors & Delight', 'Aquaculture Delight', 'Crate Delight', 'Cultural Delights', 'Display Delight', 'Dumpling’s Delight', 'End’s Delight', 'Expanded Delight', 'Festive Delight', 'L_Ender’s Delight', 'Miner’s Delight', 'More Delight', 'Nature’s Delight', 'Twilight Flavors & Delight', 'Ube’s Delight', 'Vegan Delight', 'Kaleidoscope Nether, End and Twilight', 'Lava Fishing Addon'] },
+  ], also: ['[Let’s Do] Herbal Brews', '[Let’s Do] Beachparty', '[Let’s Do] Blooming Nature', 'Aether’s Delight', 'Ars Nouveau’s Flavors & Delight', 'Aquaculture Delight', 'Crate Delight', 'Cultural Delights', 'Display Delight', 'Dumpling’s Delight', 'End’s Delight', 'Expanded Delight', 'Festive Delight', 'Miner’s Delight', 'Nature’s Delight', 'Twilight Flavors & Delight', 'Ube’s Delight', 'Vegan Delight', 'Kaleidoscope Nether, End and Twilight', 'Lava Fishing Addon'] },
 
   { id: 'animals', name: 'Animals and pets', intro: 'Wildlife, companions and little helpers.', mods: [
     ['Naturalist', 'naturalist', 'Real-world animals such as bears, deer, snails and elephants.'],
@@ -94,10 +85,9 @@ const CATEGORIES = [
     ['Handcrafted', 'handcrafted', 'Detailed furniture.', '', 'mr:handcrafted'],
     ['Another Furniture', 'another_furniture', 'Simple furniture in the vanilla style.'],
     ['Cluttered', 'cluttered', 'Unusual decorations inspired by various media.'],
-    ['Yuushya', 'yuushya-', 'City and street decorations.', '', 'https://yuushya.com/townscape/'],
     ['Fairy Lights', 'fairylights', 'Strings of lights to hang between blocks.'],
     ['Chimes', 'Chimes', 'Wind chimes that ring when hung up.', '', 'cf:chimes'],
-  ], also: ['[Let’s Do] Furniture', 'Beautify', 'Amendments', 'KleeSlabs', 'Every Compat', 'Night Lights', 'Yuushya Modelling'] },
+  ], also: ['[Let’s Do] Furniture', 'Beautify', 'Amendments', 'KleeSlabs', 'Night Lights'] },
 
   { id: 'storage', name: 'Storage', intro: 'Keep your items sorted and carry more.', mods: [
     ['Sophisticated Backpacks', 'sophisticatedbackpacks', 'Backpacks you can upgrade with more space and automatic features.', 'Craft a backpack and press B to open it.', 'cf:sophisticated-backpacks'],
@@ -137,7 +127,7 @@ const CATEGORIES = [
     ['Easy Villagers', 'easy-villagers', 'Carry villagers and use them in compact machines.', 'The pick up and trade cycling keys are not set. Add them under Controls.', 'cf:easy-villagers'],
     ['Shoulder Surfing', 'ShoulderSurfing', 'A third-person camera over your shoulder.', 'Press F5 to change view and U to swap shoulders.', 'https://github.com/Exopandora/ShoulderSurfing'],
     ['Just Zoom', 'justzoom', 'Hold C to zoom.', '', 'cf:just-zoom'],
-  ], also: ['Mouse Tweaks', 'Inventory Essentials', 'Leaves Be Gone', 'Easy Anvils', 'Easy Magic', 'Polymorph', 'Durability Tooltip', 'ItemPhysic', 'Controlling'] },
+  ], also: ['Mouse Tweaks', 'Inventory Essentials', 'Leaves Be Gone', 'Easy Anvils', 'Easy Magic', 'Polymorph', 'Durability Tooltip', 'Controlling'] },
 ];
 
 const key = (k) => `<kbd>${k}</kbd>`;
@@ -206,7 +196,7 @@ const GUIDES = [
     <p class="note">Some keys do two things. If one gets in your way, change it.</p>
     <h2>Categories worth checking</h2>
     <p>Look through these and set or change keys to suit you. Several of their actions have no key yet.</p>
-    <ul class="cols"><li>Aether</li><li>Ars Nouveau</li><li>Adorable Hamster Pets</li><li>Create</li><li>Easy Villagers</li><li>Emotecraft</li><li>Epic Fight camera</li><li>Iron’s Spells ’n Spellbooks</li><li>Simply Swords</li></ul>` },
+    <ul class="cols"><li>Aether</li><li>Ars Nouveau</li><li>Adorable Hamster Pets</li><li>Create</li><li>Easy Villagers</li><li>Emotecraft</li><li>Epic Fight camera</li><li>Simply Swords</li></ul>` },
 
   { id: 'commands', name: 'Player commands', html: `
     <p>Type these in chat. Words in &lt;angle brackets&gt; are yours to fill in.</p>
