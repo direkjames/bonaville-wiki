@@ -1,0 +1,88 @@
+/* Hallmark · custom · Bonaville wiki, guidebook layout · colours from the BONA logo */
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600&display=swap');
+:root {
+  --navy: #1e0e45; --blue: #1b53a1; --cyan: #38cfee; --on-navy: #f3f7fc;
+  --paper: #f3f7fc; --surface: #ffffff; --ink: #1e0e45; --muted: #4d4a6b;
+  --line: #d3dded; --link: #1b53a1; --slot: #dde7f4; --slot-hi: #ffffff; --slot-lo: #9fb2d1;
+  --warn: #fff3d6; --warn-line: #b7791f;
+  --display: 'Pixelify Sans', system-ui, sans-serif; --body: system-ui, sans-serif; --mono: ui-monospace, Consolas, monospace;
+  --shadow: 0 10px 30px rgb(30 14 69 / .10);
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --paper: #120a29; --surface: #1d1340; --ink: #eef4ff; --muted: #b3b6d6;
+  --line: #342a60; --link: #6fe0f8; --slot: #2a1f55; --slot-hi: #46397a; --slot-lo: #0b0619;
+  --warn: #3a2a10; --warn-line: #e0a83a; --shadow: 0 10px 30px rgb(0 0 0 / .45);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 var(--body); }
+/* letter-spacing stops the pixel font drawing "fi" as "A" */
+h1, h2, h3, .brand, .inventory b { font-family: var(--display); font-weight: 600; letter-spacing: .03em; }
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+h1 { font-size: clamp(32px, 5vw, 52px); margin: 0 0 12px; }
+h2 { font-size: 28px; margin: 40px 0 12px; }
+h3 { font-size: 20px; margin: 24px 0 8px; }
+p { margin: 0 0 12px; }
+li { margin-bottom: 4px; }
+a { color: var(--link); }
+:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+img.px { image-rendering: pixelated; object-fit: cover; object-position: top; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.layout { display: grid; grid-template-columns: 300px minmax(0, 1fr); min-height: 100vh; }
+aside { background: var(--navy); color: var(--on-navy); padding: 20px 16px; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+aside a { display: flex; align-items: center; gap: 12px; padding: 8px; color: var(--on-navy); text-decoration: none; border-radius: 4px; }
+aside a:hover, aside a[aria-current] { background: var(--blue); }
+aside a.brand { padding: 0; background: none; font-size: 23px; }
+.brand img { background: var(--on-navy); border-radius: 6px; padding: 4px; }
+aside h2 { font-size: 17px; margin: 24px 0 8px; color: var(--cyan); }
+aside ul { list-style: none; margin: 0; padding: 0; }
+aside li { margin: 0; }
+aside img.px { width: 24px; height: 24px; }
+.menu { display: none; min-height: 44px; padding: 0 16px; font: inherit; color: var(--on-navy); background: var(--blue); border: 2px solid var(--cyan); border-radius: 4px; cursor: pointer; }
+.search, .theme { min-height: 44px; font: inherit; color: var(--ink); background: var(--surface); border-radius: 4px; }
+.search { width: 100%; padding: 0 16px; border: 2px solid var(--cyan); }
+.theme { padding: 0 8px; border: 1px solid var(--line); }
+
+.page { padding: 24px clamp(20px, 5vw, 64px) 40px; min-width: 0; }
+.bar { display: flex; justify-content: flex-end; }
+main, footer { max-width: 760px; margin-inline: auto; }
+main { min-height: 70vh; }
+footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+
+.scroll { overflow-x: auto; margin-bottom: 16px; }
+table { width: 100%; border-collapse: collapse; background: var(--surface); box-shadow: var(--shadow); }
+th, td { padding: 12px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+code { font-family: var(--mono); font-size: .92em; background: var(--slot); padding: 2px 4px; border-radius: 4px; }
+kbd { display: inline-block; min-width: 2.4em; padding: 0 8px; text-align: center; white-space: nowrap; font: 600 14px/1.8 var(--body);
+  background: var(--surface); border: 1px solid var(--slot-lo); border-bottom-width: 4px; border-radius: 4px; }
+.note { padding: 16px 20px; margin: 16px 0; background: var(--warn); border: 2px solid var(--warn-line); border-radius: 4px; }
+.note h2 { margin: 0 0 8px; font-size: 22px; }
+.note ul { margin: 0; padding-left: 20px; }
+.button { display: inline-block; padding: 12px 20px; font-weight: 600; text-decoration: none; color: var(--on-navy); background: var(--blue); border-radius: 4px; }
+.button:hover { background: var(--navy); }
+.cols { columns: 220px; padding-left: 20px; }
+.mod { scroll-margin-top: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+.start { padding-left: 12px; border-left: 4px solid var(--cyan); }
+
+.inventory { list-style: none; margin: 24px 0 0; padding: 8px; background: var(--surface); border: 4px solid var(--navy); border-radius: 6px; box-shadow: var(--shadow);
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 4px; }
+.inventory li { margin: 0; }
+.inventory a { display: flex; gap: 16px; align-items: center; height: 100%; padding: 8px; color: var(--ink); text-decoration: none; border-radius: 4px; }
+.inventory a:hover { background: var(--slot); }
+.inventory b { display: block; font-size: 18px; }
+.inventory small { display: block; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.slot { display: grid; place-items: center; flex: none; width: 56px; height: 56px; background: var(--slot);
+  border: 3px solid; border-color: var(--slot-lo) var(--slot-hi) var(--slot-hi) var(--slot-lo); }
+.slot img { width: 36px; height: 36px; }
+
+@media (max-width: 760px) {
+  .layout { grid-template-columns: minmax(0, 1fr); align-content: start; }
+  aside { position: static; height: auto; }
+  .menu { display: block; }
+  nav { display: none; }
+  aside.open nav { display: block; }
+}

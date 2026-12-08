@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bonaville Wiki</title>
+<meta name="description" content="Guides and mod pages for the Bonaville modpack.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+  <aside>
+    <div class="top">
+      <a class="brand" href="#home"><img src="assets/logo.webp" alt="" width="46" height="45">Bonaville Wiki</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+    <input class="search" type="search" placeholder="Search the wiki" aria-label="Search the wiki">
+    <nav id="nav">
+      <h2>Start here</h2>
+      <ul class="guides"></ul>
+      <h2>Mods</h2>
+      <ul class="mods"></ul>
+    </nav>
+  </aside>
+  <div class="page">
+    <div class="bar"><select class="theme" aria-label="Theme"><option value="light">Light</option><option value="dark">Dark</option><option value="system">System</option></select></div>
+    <main id="content"><noscript>This wiki needs JavaScript turned on.</noscript></main>
+    <footer>Made for our friend group. Mods and item art belong to their authors. Not affiliated with Mojang or Microsoft.</footer>
+  </div>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
