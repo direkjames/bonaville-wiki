@@ -23,7 +23,7 @@ const modSection = ([name, , what, start, url]) => {
 const pages = {
   home: ['Home', () => `
     <h1>Welcome to Bonaville</h1>
-    <p>Everything in our modpack, in one place. New here? Start with <a href="#install">Install and join</a>.</p>
+    <p>Our server runs on NeoForge 1.21.1. New here? Start with <a href="#install">Install and join</a>.</p>
     <ul class="inventory">${CATEGORIES.map((c) => `<li><a href="#${c.id}"><span class="slot">${icon(c.id)}</span><span><b>${c.name}</b><small>${c.intro}</small></span></a></li>`).join('')}</ul>`],
 };
 GUIDES.forEach((g) => { pages[g.id] = [g.name, () => `<h1>${g.name}</h1>${g.html}`]; });

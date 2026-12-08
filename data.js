@@ -137,7 +137,7 @@ const commands = (rows) => table(['Command', 'What it does'], rows.map(([c, d]) 
 
 const GUIDES = [
   { id: 'install', name: 'Install and join', html: `
-    <p>Follow these steps to install the modpack and join our server.</p>
+    <p>Follow these steps to install the modpack and join our server. The server runs on <b>NeoForge 1.21.1</b>.</p>
     <div class="note"><h2>First, check your launcher</h2><ul>
       <li><b>TLauncher:</b> we highly recommend switching to TLegacy. TLauncher forces a “TLSkins” mod that you can’t delete, and it causes problems with our modpack.</li>
       <li><b>Default Minecraft Launcher:</b> switch to Modrinth, CurseForge, Prism or ATLauncher, so you can import the modpack easily.</li>
